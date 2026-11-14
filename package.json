@@ -33,8 +33,7 @@
     "prepublishOnly": "bun run build",
     "lint": "oxlint --fix && oxfmt",
     "lint:check": "oxlint && oxfmt --check",
-    "release": "changesets-local",
-    "release:check": "bun run build && bun run types && bun run test"
+    "release": "changesets-local"
   },
   "dependencies": {
     "postgres": "^3.4.9 || ^4.1.0"
